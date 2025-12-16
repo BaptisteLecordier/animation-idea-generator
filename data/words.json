@@ -1,0 +1,161 @@
+{
+  "accentColor": "#ec1b8e",
+
+  "sujetsNoms": [
+    { "name": "vieille dame", "genre": "f" },
+    { "name": "mouette", "genre": "f" },
+    { "name": "plante", "genre": "f", "elision": false },
+
+    { "name": "robot", "genre": "m" },
+    { "name": "pigeon", "genre": "m" },
+    { "name": "chien", "genre": "m" },
+    { "name": "fantôme", "genre": "m" },
+    { "name": "cactus", "genre": "m" },
+
+    { "name": "sirène", "genre": "f" },
+    { "name": "bibliothécaire", "genre": "f" },
+    { "name": "contrôleuse SNCF", "genre": "f" },
+    { "name": "chaise de bureau", "genre": "f" },
+    { "name": "dinde", "genre": "f" },
+    { "name": "araignée", "genre": "f", "elision": true },
+
+    { "name": "mime", "genre": "m" },
+    { "name": "agent de sécurité", "genre": "m" },
+    { "name": "astronaute", "genre": "m", "elision": true },
+    { "name": "nain de jardin", "genre": "m" },
+    { "name": "homme invisible", "genre": "m", "elision": true },
+    { "name": "escargot", "genre": "m", "elision": true }
+  ],
+
+  "adjectifs": [
+    { "m": "timide", "f": "timide" },
+    { "m": "hyperactif", "f": "hyperactive" },
+    { "m": "philosophe", "f": "philosophe" },
+    { "m": "bureaucrate", "f": "bureaucrate" },
+    { "m": "anxieux", "f": "anxieuse" },
+    { "m": "susceptible", "f": "susceptible" },
+    { "m": "trop sérieux", "f": "trop sérieuse" },
+    { "m": "en burnout", "f": "en burnout" },
+
+    { "m": "dramatiquement banal", "f": "dramatiquement banale" },
+    { "m": "convaincu d’être une légende", "f": "convaincue d’être une légende" },
+    { "m": "à deux doigts de craquer", "f": "à deux doigts de craquer" },
+    { "m": "allergique à la logique", "f": "allergique à la logique" },
+    { "m": "nostalgique du futur", "f": "nostalgique du futur" },
+    { "m": "persuadé d’être un objet", "f": "persuadée d’être un objet" },
+    { "m": "hanté par une notification", "f": "hantée par une notification" },
+    { "m": "très poli mais menaçant", "f": "très polie mais menaçante" }
+  ],
+
+  "lieux": [
+    "dans une laverie",
+    "au sommet d’un phare",
+    "dans un open space désert",
+    "sur un passage piéton",
+    "dans un ascenseur bloqué",
+    "au milieu d’un rond-point",
+    "dans une salle d’attente",
+    "à un arrêt de bus",
+
+    "dans une supérette à 2h du matin",
+    "dans un couloir d’hôtel interminable",
+    "sur un tapis roulant d’aéroport",
+    "devant une machine à café en grève",
+    "dans un parking souterrain qui résonne",
+    "dans une bibliothèque en mode apocalypse",
+    "sous un échafaudage qui grince",
+    "dans un musée où tout te regarde"
+  ],
+
+  "objets": {
+    "nourriture": [
+      "une banane",
+      "un croissant",
+      "une sucette géante",
+      "un paquet de pâtes",
+      "un sandwich triangulaire",
+      "une soupe en brique",
+      "un yaourt suspect",
+      "un cornichon héroïque"
+    ],
+    "bureau": [
+      "un tampon administratif",
+      "un classeur vide",
+      "une agrafeuse",
+      "un post-it",
+      "un badge d’accès qui ment",
+      "une imprimante qui juge",
+      "un open-space en miniature",
+      "un tableau blanc accusateur"
+    ],
+    "maison": [
+      "un grille-pain",
+      "un ventilateur",
+      "une chaise pliante",
+      "un rouleau de scotch",
+      "un aspirateur possessif",
+      "une télécommande introuvable",
+      "une lampe qui clignote exprès",
+      "un coussin trop confiant"
+    ],
+    "temps": [
+      "une horloge",
+      "un minuteur",
+      "un réveil",
+      "un calendrier rancunier",
+      "un sablier anxieux",
+      "un planning qui se réécrit tout seul"
+    ],
+    "mystere": [
+      "un objet invisible",
+      "une ombre",
+      "un miroir",
+      "un double maléfique",
+      "un bruit sans source",
+      "une porte qui n’existait pas"
+    ],
+    "exterieur": [
+      "un cône de chantier",
+      "un parapluie",
+      "un panneau sens interdit",
+      "un ballon dégonflé",
+      "un pigeon en plastique",
+      "une trottinette en fugue",
+      "un plot orange intimidant",
+      "un ticket de parking éternel"
+    ]
+  },
+
+  "actions": [
+    { "verb": "négocie avec", "cats": ["mystere", "exterieur"] },
+    { "verb": "tente de dresser", "cats": ["nourriture"] },
+    { "verb": "essaie de réparer", "cats": ["maison", "temps"] },
+    { "verb": "déclare la guerre à", "cats": ["bureau", "maison"] },
+    { "verb": "fait un entretien d’embauche à", "cats": ["bureau", "mystere"] },
+    { "verb": "organise un cours de yoga pour", "cats": ["exterieur", "maison", "temps"] },
+
+    { "verb": "fait semblant d’être", "cats": ["bureau", "mystere", "exterieur"] },
+    { "verb": "met en place un protocole de crise pour", "cats": ["bureau", "temps"] },
+    { "verb": "tente de convaincre", "cats": ["mystere", "maison"] },
+    { "verb": "adopte officiellement", "cats": ["exterieur", "nourriture"] },
+    { "verb": "lance un débat public contre", "cats": ["bureau", "exterieur"] },
+    { "verb": "essaie de faire signer un contrat à", "cats": ["bureau", "mystere"] }
+  ],
+
+  "styles": [
+    "2D Ghibli",
+    "3D low poly",
+    "sakuga",
+    "anime minimaliste",
+    "stop motion",
+    "pixel art",
+    "3D toon",
+
+    "papier découpé",
+    "crayon gribouillé",
+    "VHS granuleux",
+    "pub des années 90",
+    "maquette en carton",
+    "motion design corporate (trop propre)"
+  ]
+}
